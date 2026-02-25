@@ -1,0 +1,43 @@
+{
+    "compilerOptions": {
+        "lib": [
+            "dom",
+            "dom.iterable",
+            "esnext"
+        ],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "strict": false,
+        "noEmit": false,
+        "esModuleInterop": true,
+        "target": "ES2016",
+        "module": "commonjs",
+        "isolatedModules": true,
+        "jsx": "preserve",
+        "incremental": true,
+        "plugins": [
+            {
+                "name": "node"
+            },
+        ],
+        "outDir": "./dist",
+        "paths": {
+            "@/*": [
+                "./server.ts*"
+            ]
+        }
+    },
+    "files": [
+        "global.d.ts"
+    ],
+    "include": [
+        "global.d.ts",
+        "node-env.d.ts",
+        "**/*.ts",
+        "**/*.tsx",
+        ".node/types/**/*.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}
